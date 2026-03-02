@@ -66,26 +66,21 @@
   display: none;
 }
 
-/* Responsive */
 @media (max-width: 1024px) {
   .movie-row {
     margin: 0 1rem;
   }
-
   .row-title {
     font-size: 1.2rem;
   }
-
   .scroll-btn {
     width: 40px;
     height: 40px;
     font-size: 1.5rem;
   }
-
   .scroll-btn-left {
     left: -50px;
   }
-
   .scroll-btn-right {
     right: -50px;
   }
@@ -95,26 +90,21 @@
   .movie-row {
     margin: 0 0.5rem;
   }
-
   .row-title {
     font-size: 1rem;
     padding-left: 0.5rem;
   }
-
   .scroll-btn {
     width: 35px;
     height: 35px;
     font-size: 1.2rem;
   }
-
   .scroll-btn-left {
     left: -45px;
   }
-
   .scroll-btn-right {
     right: -45px;
   }
-
   .movies-scroll-container {
     gap: 0.3rem;
     margin: 0 0.5rem;

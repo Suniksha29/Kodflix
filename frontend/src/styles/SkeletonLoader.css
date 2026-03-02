@@ -1,0 +1,60 @@
+.skeleton-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background: #0f0f0f;
+}
+
+.skeleton-hero {
+  height: 100vh;
+  background: linear-gradient(90deg, #1a1a1a 25%, #2a2a2a 50%, #1a1a1a 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.skeleton-rows {
+  padding: 2rem 2rem;
+}
+
+.skeleton-row {
+  margin-bottom: 2rem;
+}
+
+.skeleton-row-title {
+  height: 28px;
+  width: 180px;
+  background: linear-gradient(90deg, #2a2a2a 25%, #3a3a3a 50%, #2a2a2a 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.skeleton-row-cards {
+  display: flex;
+  gap: 0.5rem;
+  overflow: hidden;
+}
+
+.skeleton-card {
+  flex: 0 0 150px;
+  height: 225px;
+  background: linear-gradient(90deg, #2a2a2a 25%, #3a3a3a 50%, #2a2a2a 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 6px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@media (max-width: 768px) {
+  .skeleton-rows {
+    padding: 1rem;
+  }
+  .skeleton-card {
+    flex: 0 0 100px;
+    height: 150px;
+  }
+}

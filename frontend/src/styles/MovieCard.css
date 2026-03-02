@@ -136,7 +136,6 @@
   transform: scale(1.05);
 }
 
-/* Responsive */
 @media (max-width: 1400px) {
   .movie-card {
     flex: 0 0 calc(20% - 4px);
@@ -149,19 +148,15 @@
     flex: 0 0 calc(25% - 4px);
     min-width: 120px;
   }
-
   .card-title {
     font-size: 0.8rem;
   }
-
   .card-description {
     display: none;
   }
-
   .card-meta {
     font-size: 0.7rem;
   }
-
   .action-btn {
     font-size: 0.7rem;
     padding: 0.3rem;
@@ -173,27 +168,21 @@
     flex: 0 0 calc(33.333% - 3px);
     min-width: 100px;
   }
-
   .movie-card:hover {
     transform: scale(1.02);
   }
-
   .card-overlay {
     padding: 0.7rem;
   }
-
   .card-title {
     font-size: 0.7rem;
   }
-
   .card-meta {
     font-size: 0.65rem;
   }
-
   .card-actions {
     gap: 0.3rem;
   }
-
   .action-btn {
     font-size: 0.6rem;
     padding: 0.25rem;
@@ -205,15 +194,12 @@
     flex: 0 0 calc(50% - 2px);
     min-width: 80px;
   }
-
   .card-overlay {
     padding: 0.5rem;
   }
-
   .card-title {
     font-size: 0.65rem;
   }
-
   .card-actions {
     display: none;
   }

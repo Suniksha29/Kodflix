@@ -23,6 +23,10 @@
   margin: 0 auto;
 }
 
+.logo {
+  text-decoration: none;
+}
+
 .logo h1 {
   font-size: 2.5rem;
   font-weight: 900;
@@ -44,6 +48,11 @@
   font-size: 0.95rem;
   font-weight: 500;
   transition: color 0.3s ease;
+}
+
+.nav-link.active {
+  color: #e50914; /* Netflix red color for active state */
+  font-weight: bold;
 }
 
 .nav-link:hover {
@@ -92,6 +101,7 @@
 }
 
 .user-profile {
+  position: relative;
   display: flex;
   align-items: center;
 }
@@ -114,25 +124,58 @@
   transform: scale(1.05);
 }
 
-/* Responsive */
+.profile-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 0.5rem;
+  min-width: 160px;
+  background: rgba(30, 30, 30, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 0.75rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.profile-dropdown-name {
+  display: block;
+  padding: 0.25rem 0;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.profile-dropdown-logout {
+  width: 100%;
+  padding: 0.5rem;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  text-align: left;
+  transition: background 0.2s;
+}
+
+.profile-dropdown-logout:hover {
+  background: rgba(229, 9, 20, 0.3);
+  border-color: #e50914;
+}
+
 @media (max-width: 1024px) {
   .header {
     padding: 0.8rem 2rem;
   }
-
   .logo h1 {
     font-size: 1.8rem;
   }
-
   .nav-menu {
     gap: 1rem;
     margin-left: 2rem;
   }
-
   .nav-link {
     font-size: 0.85rem;
   }
-
   .search-box input {
     width: 150px;
   }
@@ -142,23 +185,18 @@
   .header {
     padding: 0.8rem 1rem;
   }
-
   .header-container {
     gap: 0.5rem;
   }
-
   .logo h1 {
     font-size: 1.5rem;
   }
-
   .nav-menu {
     display: none;
   }
-
   .search-box {
     display: none;
   }
-
   .user-profile {
     margin-left: auto;
   }
